@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./assets/banner.svg" alt="Andrés González Ordóñez — Data & Software Engineer" width="100%">
+  <img src="./assets/profile-card.png" alt="Andrés González Ordóñez — Data & Software Engineer. Turning accounting data into reliable, decision-ready insights." width="100%">
 </p>
 
 <p align="center">
